@@ -6,3 +6,4 @@ A small repo for trying out GitHub workflows: issues, branches, and pull request
 
 - Initial commit
 - Log update 1
+- Log update 2
