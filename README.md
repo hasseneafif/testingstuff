@@ -24,3 +24,4 @@ A small repo for trying out GitHub workflows: issues, branches, and pull request
 - Log update 17
 - Log update 18
 - Log update 19
+- Log update 20
